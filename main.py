@@ -1,18 +1,15 @@
 import os
 
-ENTRY = """Tuna-Caper Lemon Crumb
-Base: 1x85g instant noodles + seasoning pack. One pot+bowl.
-Broth: 400ml water, 1tbsp tuna oil, 2 garlic cloves sliced, 1tsp fish sauce, 1/2tsp chilli flakes, zest 1/2 lemon.
-Protein 80g tuna in oil, drained. Veg 60g peas, 2 spring onions sliced. Egg 1 beaten. Top: 2tbsp panko, 1tbsp parmesan, 1tsp capers, 1tbsp lemon juice.
-1. Medium heat: toast panko+parmesan in 1tsp tuna oil 2min; set aside.
-2. Medium heat: warm 2tsp oil+garlic+chilli+zest 1min; add water, fish sauce, seasoning; boil 1min.
-3. High heat: noodles 2min30s, add peas 30s.
-4. Low heat: drizzle egg for ribbons, stir 30s; fold tuna 30s.
-5. Off heat 30s: add lemon juice, capers, spring onion; add crumb.
-Taste: tuna umami, lemon-caper acid, heat, rich oil; pack leads.
-Var A: 80g rotisserie chicken +1/2tsp smoked paprika.
-Var B: 80g tofu +1tsp sesame oil +chilli.
-Tips: 1) Pull noodles 30s early; broth finishes them in bowl. 2) Crumb last, crisp. 3) Lemon off heat, serve now; sitting softens noodles."""
+ENTRY = """Tuna, Lemon & Caper Crumb
+1 pack 85 g + seasoning.
+Boost: 1 tbsp tuna oil, 2 sliced garlic cloves, 1/2 tsp chilli flakes, 1/2 lemon zest.
+Protein: 80 g tuna in oil, drained. Veg: 60 g peas, 2 sliced spring onions. Egg: 1. Top: 2 tbsp panko, 1 tbsp parmesan, 1 tsp chopped capers, 1 tbsp lemon juice.
+1. Medium: toast panko + parmesan in 1 tsp oil 2 min till golden; set aside.
+2. Medium: bloom garlic, chilli, zest in other 2 tsp oil 1 min; add 400 ml water + seasoning; boil 1 min.
+3. Simmer: egg 6.5 min; cool under tap 30 sec, peel, halve.
+4. High: noodles 2.5 min, peas last 1 min. Off heat: fold in tuna, lemon, capers, spring onion 30 sec. Serve jammy egg + crumb; break yolk into broth.
+Swaps: A) 80 g roast chicken for tuna + 1/2 tsp smoked paprika (2). B) 80 g tofu for tuna, crisped 3 min in 1 tsp oil + 1 tsp sesame oil, 1/2 tsp chilli crisp.
+Tips: 1) 400 ml only, noodles 30 sec early: rich, springy. 2) Crumb last: crisp top, acid per bite. 3) Lemon off heat, eat now: bright, not soggy."""
 
 
 def main():
